@@ -89,3 +89,6 @@ Case-2: commited changes (for many commit)
 Fork
 A fork is a new repository that shares code and visibility settings with the original "upstream" repository
 it is a rough copy
+
+// This command changes (or sets) the URL of the remote repository named origin for your local Git project.
+git remote set-url origin https://<username>:<personal_access_token>@github.com/<owner>/<repo>.git
